@@ -103,7 +103,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 <a name="expect"></a>
 # What results can you expect?
 
-![Supported]https://github.com/CAST-Extend/com.castsoftware.labs.db2batch.cobol.link/blob/main/Link%20Between%20JCL%20Step%20and%20the%20Cobol%20Program.png)
+![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.db2batch.cobol.link/blob/main/Link_Between_JCL_Step_and_the_Cobol_Program.png)
 
 
 
@@ -116,9 +116,9 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 | CallLink| JCL Step  | Cobol Program  |
 
 <a name="graphical"></a>
-## Sample graphical view in Enlighten
 
-![Supported]https://github.com/CAST-Extend/com.castsoftware.labs.db2batch.cobol.link/blob/main/Link%20Between%20JCL%20Step%20and%20the%20Cobol%20Program.png)
+## Sample graphical view in Enlighten
+![Supported](https://github.com/CAST-Extend/com.castsoftware.labs.db2batch.cobol.link/blob/main/Link_Between_JCL_Step_and_the_Cobol_Program.png)
 
 
 <a name="rules"></a>
