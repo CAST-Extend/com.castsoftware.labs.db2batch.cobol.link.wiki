@@ -113,7 +113,7 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| CallLink| JCL Step  | Cobol Program  |
+| CallLink| JCL Step  | Cobol Program  |Cobol DB2 program GCCE561 is executed through DB2BATCH command Using COSUTILR utility.
 
 <a name="graphical"></a>
 
@@ -134,7 +134,7 @@ none
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- none
+- Dynamic symbols in JCL/procedures is not supported.
 
 <a name="rn"></a>
 # Release Notes
